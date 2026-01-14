@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <link rel="stylesheet" href="styles.css">
+        <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+    </head>
+    <body>
+        <h1>📚 Biblioteca de Libros 📚</h1>
+
+        <section class="form-section">
+            <h2>Agregar / Editar</h2>
+            <form id="bookForm">
+                <input type="hidden" id="bookId">
+                <input type="text" id="title" placeholder="Título" required>
+                <input type="text" id="author" placeholder="Autor" required>
+                <input type="text" id="genre" placeholder="Género" required>
+                <button type="submit">Guardar</button>
+            </form>
+        </section>
+        <section>
+            <h2>Listado de libros</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Título</th>
+                        <th>Autor</th>
+                        <th>Género</th>
+                        <th>Acciones</th>
+                    </tr>
+                </thead>
+                <tbody id="bookTable"></tbody>
+            </table>
+        </section>
+
+        <script src="script.js"></script>
+    </body>
+</html>
